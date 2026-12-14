@@ -7,3 +7,5 @@ sp-corp-bu-alz-finance-infra-prod,corp-bu-finance-infra,delegates roles only
 sp-corp-bu-alz-finance-infra-web-app-prod,corp-bu-finance-infra,for webAppModule SimpleOAuth2
 sp-corp-bu-alz-finance-infra-api-app-prod,corp-bu-finance-infra,for apiAppModule SimpleOAuth2
 sp-corp-bu-alz-finance-infra-plan-prod,corp-bu-finance-infra,delegates roles only
+sp-corp-platform-aks-infra-prod,corp-platform-aks-infra,delegates roles only
+sp-corp-platform-aks-infra-plan-prod,corp-platform-aks-infra,delegates roles only
